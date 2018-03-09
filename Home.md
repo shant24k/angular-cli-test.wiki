@@ -33,7 +33,7 @@ To create new project & run it:
 `"scripts": [`
 
         "../node_modules/moment/min/moment.min.js",
-	   "../node_modules/jquery/dist/jquery.min.js"
+	    "../node_modules/jquery/dist/jquery.min.js"
 `]`
      
 
